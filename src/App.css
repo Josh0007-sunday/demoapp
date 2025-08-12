@@ -75,6 +75,9 @@ body {
 .disconnect:hover {
   background: #ff7875;
 }
+.disconnect:hover {
+  background: #ff7875;
+}
 
 button[disabled] {
   opacity: 0.6;
